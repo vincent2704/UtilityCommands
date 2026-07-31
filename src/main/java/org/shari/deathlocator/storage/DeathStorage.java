@@ -24,8 +24,8 @@ public final class DeathStorage {
             .create();
 
     private static final Type STORAGE_TYPE =
-            new TypeToken<Map<String, DeathLocationData>>() {
-            }.getType();
+            new TypeToken<Map<String, DeathLocationData>>() {}
+                    .getType();
 
     private static final Path STORAGE_DIRECTORY =
             FabricLoader.getInstance()
