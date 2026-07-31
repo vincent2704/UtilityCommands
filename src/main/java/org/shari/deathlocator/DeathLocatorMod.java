@@ -1,6 +1,7 @@
 package org.shari.deathlocator;
 
 import net.fabricmc.api.ModInitializer;
+import org.shari.deathlocator.command.CurrentLocationCommand;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -19,6 +20,7 @@ public final class DeathLocatorMod implements ModInitializer {
     public void onInitialize() {
         DeathStorage.load();
         DeathEvents.register();
+        CurrentLocationCommand.register();
         LastDeathCommand.register();
 
         LOGGER.info("Death Locator został uruchomiony.");
