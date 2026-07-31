@@ -1,9 +1,9 @@
-package org.shari.deathlocator.client;
+package org.shari.utilitycommands.client;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
-public class DeathlocatorDataGenerator implements DataGeneratorEntrypoint {
+public class UtilityCommandsDataGenerator implements DataGeneratorEntrypoint {
 
     @Override
     public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {

@@ -1,8 +1,8 @@
-package org.shari.deathlocator.util;
+package org.shari.utilitycommands.util;
 
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
-import org.shari.deathlocator.storage.DeathLocationData;
+import org.shari.utilitycommands.storage.DeathLocationData;
 
 import java.time.format.DateTimeFormatter;
 

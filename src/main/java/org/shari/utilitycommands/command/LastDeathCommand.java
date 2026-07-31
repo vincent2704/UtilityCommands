@@ -1,4 +1,4 @@
-package org.shari.deathlocator.command;
+package org.shari.utilitycommands.command;
 
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.context.CommandContext;
@@ -6,9 +6,9 @@ import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.server.level.ServerPlayer;
-import org.shari.deathlocator.storage.DeathLocationData;
-import org.shari.deathlocator.storage.DeathStorage;
-import org.shari.deathlocator.util.ChatUtil;
+import org.shari.utilitycommands.storage.DeathLocationData;
+import org.shari.utilitycommands.storage.DeathStorage;
+import org.shari.utilitycommands.util.ChatUtil;
 
 import static net.minecraft.commands.Commands.literal;
 

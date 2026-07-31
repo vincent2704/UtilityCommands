@@ -1,10 +1,10 @@
-package org.shari.deathlocator.storage;
+package org.shari.utilitycommands.storage;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.reflect.TypeToken;
 import net.fabricmc.loader.api.FabricLoader;
-import org.shari.deathlocator.DeathLocatorMod;
+import org.shari.utilitycommands.UtilityCommands;
 
 import java.io.IOException;
 import java.io.Reader;
@@ -30,7 +30,7 @@ public final class DeathStorage {
     private static final Path STORAGE_DIRECTORY =
             FabricLoader.getInstance()
                     .getConfigDir()
-                    .resolve(DeathLocatorMod.MOD_ID);
+                    .resolve(UtilityCommands.MOD_ID);
 
     private static final Path STORAGE_FILE =
             STORAGE_DIRECTORY.resolve("deaths.json");
@@ -53,7 +53,7 @@ public final class DeathStorage {
             Files.createDirectories(STORAGE_DIRECTORY);
 
             if (!Files.exists(STORAGE_FILE)) {
-                DeathLocatorMod.LOGGER.info("Brak pliku deaths.json — zostanie utworzony przy pierwszej śmierci.");
+                UtilityCommands.LOGGER.info("Brak pliku deaths.json — zostanie utworzony przy pierwszej śmierci.");
                 return;
             }
 
@@ -66,9 +66,9 @@ public final class DeathStorage {
                 }
             }
 
-            DeathLocatorMod.LOGGER.info("Wczytano {} zapisanych miejsc śmierci.", deaths.size());
+            UtilityCommands.LOGGER.info("Wczytano {} zapisanych miejsc śmierci.", deaths.size());
         } catch (IOException exception) {
-            DeathLocatorMod.LOGGER.error("Nie udało się wczytać miejsc śmierci.", exception);
+            UtilityCommands.LOGGER.error("Nie udało się wczytać miejsc śmierci.", exception);
         }
     }
 
@@ -80,7 +80,7 @@ public final class DeathStorage {
                 GSON.toJson(deaths, STORAGE_TYPE, writer);
             }
         } catch (IOException exception) {
-            DeathLocatorMod.LOGGER.error("Nie udało się zapisać miejsc śmierci.", exception);
+            UtilityCommands.LOGGER.error("Nie udało się zapisać miejsc śmierci.", exception);
         }
     }
 }

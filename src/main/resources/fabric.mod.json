@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "deathlocator",
+  "id": "utilitycommands",
   "version": "${version}",
-  "name": "deathlocator",
+  "name": "Utility Commands",
   "description": "",
   "authors": [],
   "contact": {},
@@ -10,19 +10,19 @@
   "environment": "server",
   "entrypoints": {
     "fabric-datagen": [
-      "org.shari.deathlocator.client.DeathlocatorDataGenerator"
+      "org.shari.utilitycommands.client.UtilityCommandsDataGenerator"
     ],
     "client": [
-      "org.shari.deathlocator.client.DeathlocatorClient"
+      "org.shari.utilitycommands.client.UtilityCommandsClient"
     ],
     "main": [
-      "org.shari.deathlocator.DeathLocatorMod"
+      "org.shari.utilitycommands.UtilityCommands"
     ]
   },
   "mixins": [
-    "deathlocator.mixins.json",
+    "utilitycommands.mixin.json",
     {
-      "config": "deathlocator.client.mixins.json",
+      "config": "utilitycommands.client.mixins.json",
       "environment": "client"
     }
   ],

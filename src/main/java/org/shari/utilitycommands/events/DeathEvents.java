@@ -1,11 +1,11 @@
-package org.shari.deathlocator.events;
+package org.shari.utilitycommands.events;
 
 
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerPlayer;
-import org.shari.deathlocator.storage.DeathLocationData;
-import org.shari.deathlocator.storage.DeathStorage;
+import org.shari.utilitycommands.storage.DeathLocationData;
+import org.shari.utilitycommands.storage.DeathStorage;
 
 public final class DeathEvents {
 

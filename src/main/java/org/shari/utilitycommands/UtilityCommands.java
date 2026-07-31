@@ -1,15 +1,15 @@
-package org.shari.deathlocator;
+package org.shari.utilitycommands;
 
 import net.fabricmc.api.ModInitializer;
-import org.shari.deathlocator.command.CurrentLocationCommand;
+import org.shari.utilitycommands.command.CurrentLocationCommand;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-import org.shari.deathlocator.command.LastDeathCommand;
-import org.shari.deathlocator.events.DeathEvents;
-import org.shari.deathlocator.storage.DeathStorage;
+import org.shari.utilitycommands.command.LastDeathCommand;
+import org.shari.utilitycommands.events.DeathEvents;
+import org.shari.utilitycommands.storage.DeathStorage;
 
-public final class DeathLocatorMod implements ModInitializer {
+public final class UtilityCommands implements ModInitializer {
 
     public static final String MOD_ID = "deathlocator";
 

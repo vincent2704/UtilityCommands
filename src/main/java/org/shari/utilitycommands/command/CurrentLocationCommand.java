@@ -1,4 +1,4 @@
-package org.shari.deathlocator.command;
+package org.shari.utilitycommands.command;
 
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.context.CommandContext;
