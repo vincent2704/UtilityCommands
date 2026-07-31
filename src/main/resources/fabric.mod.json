@@ -16,7 +16,7 @@
       "org.shari.deathlocator.client.DeathlocatorClient"
     ],
     "main": [
-      "org.shari.deathlocator.Deathlocator"
+      "org.shari.deathlocator.DeathLocatorMod"
     ]
   },
   "mixins": [
