@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "deathlocator",
+  "version": "${version}",
+  "name": "deathlocator",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.shari.deathlocator.client.DeathlocatorDataGenerator"
+    ],
+    "client": [
+      "org.shari.deathlocator.client.DeathlocatorClient"
+    ],
+    "main": [
+      "org.shari.deathlocator.Deathlocator"
+    ]
+  },
+  "mixins": [
+    "deathlocator.mixins.json",
+    {
+      "config": "deathlocator.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
